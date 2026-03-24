@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barcelona</title>
+    <style>
+      body {
+        background: linear-gradient(#a50044, #004d98);
+        font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      }
+      h1 {
+        text-align: center;
+      }
+      h2 {
+        text-align: center;
+      }
+      p {
+        color: white;
+        line-height: 1.5;
+        font-size: 15px;
+      }
+      img {
+        max-width: 100%;
+      }
+      button {
+        display: block;
+        margin: 0 auto;
+        border: 1px solid #004d98;
+        background: white;
+        font-size: 20px;
+        border-radius: 6px;
+        padding: 10px 15px;
+        transition: all 150ms ease-in-out;
+        color: #004d98;
+      }
+      button:hover {
+        background: linear-gradient(#004d98, #a50044);
+        color: white;
+        cursor: pointer;
+      }
+      .container {
+        max-width: 600px;
+        background: linear-gradient(#004d98, #a50044);
+        padding: 20px;
+        border-radius: 10px;
+        margin: 20px auto;
+      }
+      footer {
+        text-align: center;
+        margin: 10px 0;
+        font-size: 18px;
+        color: white;
+      }
+      footer a {
+        color: white;
+      }
+      .theme-button {
+        font-size: 10px;
+        background: linear-gradient(#004d98, #a50044);
+        color: white;
+        padding: 5 8px;
+      }
+      .theme-button:hover {
+        background: white;
+        color: black;
+      }
+      .Mbappe {
+        border-radius: 15px;
+        transition: all 150ms ease-in-out;
+      }
+      .Mbappe:hover {
+        transform: scale(1.1);
+        filter: contrast(80%);
+      }
+      .grid {
+        display: grid;
+        grid-gap: 20px;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        margin: 15px 0;
+      }
+      .grid img {
+        width: 100%;
+        border-radius: 8px;
+        transition: all 150ms ease-in-out;
+      }
+      .grid img:hover {
+        transform: scale(2);
+      }
+      .dark{
+    background: linear-gradient(#004d98, #a50044);
+        color: white;
+      }
+      .dark .container{
+        background: rgba(255, 255, 255, 0.1);
+      }
+      .dark a{
+        color: #004d98;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="theme-button">Change Theme</button>
+    <div class="container">
+      <h1>SOCCER ⚽</h1>
+      <h2>My favourite hobby</h2>
+      <a
+        href="https://en.wikipedia.org/wiki/Association_football"
+        target="_blank"
+        class="Read on Wikipedia"
+      >
+        <img
+          src="https://www.progressivesoccertraining.com/wp-content/uploads/2024/05/soccer-etymology-origin-1024x683.jpeg"
+          class="Mbappe"
+        />
+      </a>
+
+      <div class="grid">
+        <img
+          src="https://cdn.britannica.com/42/244842-050-5332F78F/Pele-1970-FIFA-World-Cup-final.jpg"
+      
+        />
+        <img
+          src="https://cdn.britannica.com/94/9294-050-1051EAE5/Diego-Maradona-defender-Argentina-South-Korean-football-1986.jpg"
+      
+        />
+        <img
+          src="https://idsb.tmgrup.com.tr/ly/uploads/images/2023/08/20/288256.jpg"
+      
+        />
+        <img
+          src="https://www.thesouthafrican.com/wp-content/uploads/2022/12/334T4YV-highres-2048x1365.jpg.optimal.jpg"
+          
+        />
+      </div>
+
+      <p>
+        Association football, more commonly known as soccer or football,is a
+        team sport played between two teams of 11 players who almost exclusively
+        use their feet to propel a ball around a pitch.The objective of the game
+        is to score more goals than the opposing team by moving the ball beyond
+        the goal line into a rectangular-framed goal defended by the opponent.
+        Traditionally, the game has been played over two 45-minute halves, for a
+        total match time of 90 minutes. With an estimated 250 million players
+        active in over 200 countries and territories, it is the world's most
+        popular sport.
+        <br />
+        <br />
+        ⚽📖
+        <a
+          href="https://en.wikipedia.org/wiki/Association_football"
+          target="_blank"
+        >
+          Read on Wikipedia
+        </a>
+        </div> 
+      </p>
+      <button>Learn Soccer</button>
+    </div>
+    <footer>
+      Coded by 
+      <a href="https://github.com/P.Mmuledi" target="_blank">P.Mmuledi</a>
+    </footer>
+    <script>
+      function changeTheme(){
+        document.body.classList.toggle("dark");
+        let themeButton = document.querySelector(".theme-button");
+        themeButton.textContent = "Change Theme";
+      }
+
+      let themeButton = document.querySelector(".theme-button");
+      themeButton.addEventListener("click", changeTheme);
+
+    </script>
+  </body>
+</html>
